@@ -19,7 +19,7 @@ header:
 
 - **"Saint Roch Playing Favourites? Plague, Product-Market Exposure and Apprentice Wages in Venice, 1594-1663"**
   <br>
-  *Work in progress*
+  *Submitted*
   <br>
   <details class="abstract">
     <summary> [Abstract]</summary>
