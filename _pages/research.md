@@ -32,8 +32,8 @@ header:
   </ul>
 
 - **"Practical Mathematics and the Geography of Knowledge in Early Modern Europe, 1400-1700"** (with Raffaele Danna and Giuliana Freschi)
-<br>
-*Work in progress*
+  <br>
+  *Work in progress*
 
 - **"By the Roll of a Die: Public Functions and Private Wealth in Pre-Modern Europe"** (with Erich Battistin and Mattia Fochesato)
   <br>
